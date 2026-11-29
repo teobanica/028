@@ -1,0 +1,25 @@
+{
+  "title": "Von Neumann reduction of old and new algebras",
+  "description": "<p>Preprint (38 pages, PDF and LaTeX source).</p><p>We give a self-contained proof of von Neumann's reduction theorem in the tracial case and apply it to groups and quantum homogeneous spaces. For the half-liberated orthogonal group we compute the center and the locally finite part of the adjoint action. Mixed rank-one rectangular orbits realize the Jones basic construction for the free projective-to-sphere inclusion. A single diagonal coordinate of a twisted Grassmannian recovers its ground field and both dimensions.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Codex"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "von Neumann algebras",
+    "central decomposition",
+    "group von Neumann algebras",
+    "compact quantum groups",
+    "quantum homogeneous spaces",
+    "Jones basic construction",
+    "twisted Grassmannians"
+  ]
+}
